@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Notebook 是一份公开的个人笔记。">
+    <meta name="theme-color" content="#f6f5ef">
+    <title>Notebook · 个人主页</title>
+    <link rel="stylesheet" href="./assets/site.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="./" aria-label="Notebook 首页">Notebook<span>.</span></a>
+        <nav aria-label="主导航">
+          <a href="#about">关于</a>
+          <a href="#notes">文章</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <h1 id="intro-title">你好，<span class="hero-name" lang="en">Notebook<span class="title-dot">.</span></span></h1>
+          <p class="hero-description">这里是我的个人主页，用来整理笔记，记录做过的东西，也留下一些还在想的问题。</p>
+          <a class="button" href="#notes">阅读文章 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-figure">
+          <img src="./assets/cover.webp" width="1200" height="800" alt="窗光落在深绿色木桌和摊开的笔记本上" fetchpriority="high">
+        </figure>
+      </section>
+
+      <div class="homepage-sections">
+        <section id="about" class="about" aria-labelledby="about-title">
+          <h2 id="about-title">关于这个站</h2>
+          <p>这里收录随手写下的笔记、项目记录和以后想再翻看的链接。</p>
+        </section>
+
+        <section id="notes" aria-labelledby="notes-title">
+          <h2 id="notes-title">近期文章</h2>
+          <ul class="note-list">
+            <li>
+              <a class="note-row" href="./notes/hello/">
+                <span class="note-copy">
+                  <span class="note-title">写在开始</span>
+                  <span class="note-description">关于这份个人主页，以及我打算在这里写什么。</span>
+                </span>
+                <span class="note-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>Notebook</small>
+        <a href="#">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
